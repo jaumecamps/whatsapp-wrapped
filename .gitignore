@@ -1,0 +1,13 @@
+# Datos de chats: nunca al repo
+data/
+wrapped-out/
+*.zip
+_chat.txt
+WhatsApp Chat*
+# HTML generados (la plantilla sí va)
+*.html
+!skills/whatsapp-wrapped/assets/template.html
+dist/
+__pycache__/
+.pytest_cache/
+.DS_Store

@@ -1,0 +1,11 @@
+{
+  "name": "whatsapp-wrapped",
+  "owner": { "name": "jaumecamps", "url": "https://github.com/jaumecamps" },
+  "plugins": [
+    {
+      "name": "whatsapp-wrapped",
+      "source": "./",
+      "description": "WhatsApp Wrapped: el resumen del año de tu grupo, en un HTML interactivo."
+    }
+  ]
+}

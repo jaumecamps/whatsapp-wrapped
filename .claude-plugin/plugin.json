@@ -1,0 +1,10 @@
+{
+  "name": "whatsapp-wrapped",
+  "version": "0.1.0",
+  "description": "Convierte el export de un grupo de WhatsApp en un Wrapped del año: HTML interactivo con rankings, premios, stickers y un Wrapped por persona. Todo el análisis se hace en local con Python.",
+  "author": { "name": "jaumecamps", "url": "https://github.com/jaumecamps" },
+  "homepage": "https://github.com/jaumecamps/whatsapp-wrapped",
+  "repository": "https://github.com/jaumecamps/whatsapp-wrapped",
+  "license": "MIT",
+  "keywords": ["whatsapp", "wrapped", "stats", "html"]
+}
